@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  font-family: 'Roboto', Arial, sans-serif;
+  color: #111827;
+  background-color: #f9fafb;
+}
+
+/* ===== Sidebar with the background image ===== */
+.sidebar {
+  position: relative;
+  flex: 0 0 37%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-image: url("https://images.unsplash.com/photo-1585202900225-6d3ac20a6962?w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Dark, semi-transparent band so the logo is readable on the busy photo */
+.logo-band {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 30vh;
+  padding: 16px 0;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.logo-image {
+  width: 120px;
+}
+
+.logo-text {
+  font-family: 'Norse', serif;
+  font-size: 100px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.photo-credit {
+  position: absolute;
+  bottom: 16px;
+  left: 0;
+  right: 0;
+  margin: 0;
+  font-size: 12px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.photo-credit a {
+  color: #ffffff;
+}
+
+/* ===== Right side ===== */
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.intro {
+  max-width: 700px;
+  padding: 0 48px;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.intro p {
+  margin: 0 0 24px;
+}
+
+.form-section {
+  margin: 8px 0 32px;
+  padding: 24px 48px 32px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.signup-form h2 {
+  margin: 0 0 24px;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+/* Two columns of fields using flexbox */
+.form-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 64px;
+  max-width: 600px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 calc(50% - 32px);
+}
+
+.form-field label {
+  margin-bottom: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #374151;
+}
+
+.form-field input {
+  padding: 6px 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+/* Blue border and soft shadow on the input being typed in */
+.form-field input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 1px 6px rgba(59, 130, 246, 0.35);
+}
+
+/* Red border once the user has typed something invalid */
+.form-field input:user-invalid {
+  border-color: #dc2626;
+}
+
+/* ===== Button and log in link ===== */
+.actions {
+  padding: 0 48px;
+}
+
+.create-account-btn {
+  padding: 14px 56px;
+  border: none;
+  border-radius: 8px;
+  background-color: #596d48;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+.create-account-btn:hover {
+  background-color: #4a5c3b;
+}
+
+.login-text {
+  margin: 24px 0 0;
+}
+
+.login-text a {
+  font-weight: 700;
+  color: #596d48;
+  text-decoration: none;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+.form-message {
+  margin: 16px 0 0;
+  font-weight: 500;
+  color: #596d48;
+}
